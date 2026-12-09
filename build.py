@@ -333,7 +333,20 @@ def shell(title: str, body: str) -> str:
       </a>
       <nav class="nav__links" aria-label="primary">
         <a href="/research/">research</a>
-        <a href="/book/">book</a>
+        <div class="nav-book">
+          <a class="nav-book__trigger" href="/book/" aria-haspopup="true" aria-expanded="false">book</a>
+          <div class="nav-book__panel" role="menu" aria-label="书架">
+            <a class="nav-book__all" role="menuitem" href="/book/">全部书架</a>
+            <p class="nav-book__group">现代大模型</p>
+            <a role="menuitem" href="/book/llm/01-architecture/">第一册 · 现代大模型架构</a>
+            <span class="nav-book__soon">第二册 · 训练与推理系统</span>
+            <a role="menuitem" href="/book/llm/03-post-training/">第三册 · 后训练与智能体</a>
+            <p class="nav-book__group">现代视觉模型</p>
+            <span class="nav-book__soon">第一册 · 现代视觉算法</span>
+            <a role="menuitem" href="/book/vision/02-vlm/">第二册 · 视觉语言建模</a>
+            <a role="menuitem" href="/book/vision/03-generation/">第三册 · 视觉生成</a>
+          </div>
+        </div>
         <a href="/life/">life</a>
         <a class="is-active" href="{BASE}/">idea</a>
       </nav>

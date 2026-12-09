@@ -134,6 +134,65 @@ img {
   color: #fff;
 }
 
+.nav-book {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.nav-book__panel {
+  display: none;
+  position: absolute;
+  top: calc(100% + 0.45rem);
+  right: 0;
+  min-width: 15.5rem;
+  padding: 0.55rem 0;
+  background: #102a42;
+  border: 1px solid var(--line);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+  z-index: 60;
+}
+
+.nav-book:hover .nav-book__panel,
+.nav-book:focus-within .nav-book__panel,
+.nav-book.is-open .nav-book__panel {
+  display: block;
+}
+
+.nav-book__panel a,
+.nav-book__panel .nav-book__soon {
+  display: block;
+  padding: 0.38rem 0.9rem;
+  font-size: 0.84rem;
+  letter-spacing: 0.02em;
+  color: var(--ink-soft);
+  border-bottom: none !important;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.nav-book__panel a:hover {
+  color: #fff !important;
+  background: rgba(244, 246, 250, 0.08);
+}
+
+.nav-book__group {
+  margin: 0.45rem 0 0.15rem;
+  padding: 0.2rem 0.9rem 0.1rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  color: rgba(244, 246, 250, 0.45);
+}
+
+.nav-book__soon {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.nav-book__all {
+  font-weight: 600;
+}
+
 /* desk column: todo + feed share one centered width */
 .desk__col {
   position: relative;
