@@ -332,6 +332,7 @@ def shell(title: str, body: str) -> str:
         <span class="nav__brand-text">shippingwang</span>
       </a>
       <nav class="nav__links" aria-label="primary">
+        <a href="/product/">product</a>
         <a href="/research/">research</a>
         <div class="nav-book">
           <a class="nav-book__trigger" href="/book/" aria-haspopup="true" aria-expanded="false">book</a>
