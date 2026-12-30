@@ -81,7 +81,7 @@ img {
   margin-inline: auto;
 }
 
-/* nav */
+/* nav — 尺寸与全站一致；颜色跟 idea 深色顶栏 */
 .nav {
   position: sticky;
   top: 0;
@@ -89,6 +89,10 @@ img {
   backdrop-filter: blur(10px);
   background: color-mix(in srgb, #071a2c 55%, transparent);
   border-bottom: 1px solid var(--line);
+}
+
+.nav .wrap {
+  width: min(100% - var(--pad) * 2, 48rem);
 }
 
 .nav__inner {
@@ -109,6 +113,8 @@ img {
   width: 1.5rem;
   height: 1.5rem;
   border-radius: 0.2rem;
+  object-fit: cover;
+  border: 1px solid rgba(244, 246, 250, 0.25);
 }
 
 .nav__brand-text {
@@ -120,18 +126,22 @@ img {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem 1rem;
+  font-family: var(--font-body);
   font-size: 0.9rem;
   letter-spacing: 0.05em;
-  color: var(--ink-soft);
 }
 
+.nav__links a {
+  color: rgba(244, 246, 250, 0.72);
+  border-bottom: 1px solid transparent;
+  padding-bottom: 0.1rem;
+  transition: color 160ms ease, border-color 160ms ease;
+}
+
+.nav__links a:hover,
 .nav__links a.is-active {
   color: #fff;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.55);
-}
-
-.nav__links a:hover {
-  color: #fff;
+  border-bottom-color: rgba(255, 255, 255, 0.55);
 }
 
 .nav-book {
@@ -676,6 +686,15 @@ img {
 @media (max-width: 40rem) {
   .nav__brand-text {
     display: none;
+  }
+
+  .nav__inner {
+    gap: 0.65rem;
+  }
+
+  .nav__links {
+    gap: 0.55rem 0.9rem;
+    font-size: 0.88rem;
   }
 
   .todo {
